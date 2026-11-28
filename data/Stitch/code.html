@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "inverse-on-surface": "#203337",
+        "background": "#031619",
+        "on-error-container": "#ffdad6",
+        "inverse-surface": "#d1e6eb",
+        "surface-container-high": "#192d30",
+        "surface-container-low": "#0a1e22",
+        "surface-tint": "#69d9c5",
+        "surface": "#031619",
+        "secondary-fixed-dim": "#ffb77d",
+        "outline-variant": "#3d4946",
+        "surface-container-highest": "#24383b",
+        "on-surface": "#d1e6eb",
+        "on-primary-fixed-variant": "#005046",
+        "on-background": "#d1e6eb",
+        "surface-container": "#0e2226",
+        "surface-bright": "#293c40",
+        "on-primary": "#003730",
+        "tertiary-container": "#00a2da",
+        "error-container": "#93000a",
+        "primary-fixed": "#87f6e1",
+        "outline": "#879390",
+        "tertiary-fixed-dim": "#7bd0ff",
+        "on-secondary-fixed-variant": "#6e3900",
+        "tertiary-fixed": "#c4e7ff",
+        "surface-dim": "#031619",
+        "on-tertiary-container": "#003348",
+        "secondary": "#ffb77d",
+        "on-primary-container": "#00362f",
+        "tertiary": "#7bd0ff",
+        "on-surface-variant": "#bcc9c5",
+        "on-secondary-container": "#432100",
+        "surface-container-lowest": "#001114",
+        "secondary-container": "#d97707",
+        "on-tertiary": "#00354a",
+        "primary": "#69d9c5",
+        "secondary-fixed": "#ffdcc3",
+        "on-error": "#690005",
+        "inverse-primary": "#006b5e",
+        "on-tertiary-fixed": "#001e2c",
+        "error": "#ffb4ab",
+        "primary-fixed-dim": "#69d9c5",
+        "on-secondary-fixed": "#2f1500",
+        "surface-variant": "#24383b",
+        "on-tertiary-fixed-variant": "#004c69",
+        "primary-container": "#2fa896",
+        "on-secondary": "#4d2600",
+        "on-primary-fixed": "#00201b"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.125rem",
+        "lg": "0.25rem",
+        "xl": "0.5rem",
+        "full": "0.75rem"
+      },
+      "spacing": {
+        "space-md": "1rem",
+        "gutter": "1.5rem",
+        "margin": "2rem",
+        "space-xs": "0.25rem",
+        "space-sm": "0.5rem",
+        "space-lg": "1.5rem",
+        "margin-sm": "1rem",
+        "gutter-sm": "1rem",
+        "space-xl": "2.5rem"
+      },
+      "fontFamily": {
+        "display-mobile": ["Newsreader"],
+        "display": ["Newsreader"],
+        "headline-md": ["Newsreader"],
+        "body-sm": ["Plus Jakarta Sans"],
+        "label-lg": ["Plus Jakarta Sans"],
+        "body-lg": ["Plus Jakarta Sans"],
+        "citation": ["Plus Jakarta Sans"],
+        "headline-lg": ["Newsreader"],
+        "label-md": ["Plus Jakarta Sans"],
+        "headline-sm": ["Plus Jakarta Sans"],
+        "body-md": ["Plus Jakarta Sans"],
+        "label-sm": ["Plus Jakarta Sans"],
+        "headline-lg-mobile": ["Newsreader"]
+      },
+      "fontSize": {
+        "display-mobile": ["1.875rem", {"lineHeight": "2.375rem", "letterSpacing": "-0.015em", "fontWeight": "400"}],
+        "display": ["2.5rem", {"lineHeight": "3rem", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+        "headline-md": ["1.375rem", {"lineHeight": "1.875rem", "fontWeight": "500"}],
+        "body-sm": ["0.8125rem", {"lineHeight": "1.375rem", "fontWeight": "400"}],
+        "label-lg": ["0.875rem", {"lineHeight": "1.25rem", "letterSpacing": "0.01em", "fontWeight": "600"}],
+        "body-lg": ["1rem", {"lineHeight": "1.625rem", "fontWeight": "400"}],
+        "citation": ["0.75rem", {"lineHeight": "1.125rem", "fontWeight": "500"}],
+        "headline-lg": ["2rem", {"lineHeight": "2.5rem", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+        "label-md": ["0.75rem", {"lineHeight": "1rem", "letterSpacing": "0.025em", "fontWeight": "600"}],
+        "headline-sm": ["1.125rem", {"lineHeight": "1.625rem", "letterSpacing": "0.01em", "fontWeight": "600"}],
+        "body-md": ["0.875rem", {"lineHeight": "1.5rem", "fontWeight": "400"}],
+        "label-sm": ["0.6875rem", {"lineHeight": "0.875rem", "letterSpacing": "0.035em", "fontWeight": "500"}],
+        "headline-lg-mobile": ["1.5rem", {"lineHeight": "2rem", "letterSpacing": "-0.01em", "fontWeight": "400"}]
+      }
+    }
+  }
+};</script></head><body class="bg-background font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 h-16 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.35)]"><div class="h-16 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md min-w-0"><img alt="HDFC Scheme Facts Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzluAehj9horjDjEVCu7zQ5Ua7c3T19yNpwUWMnTG1sokV1Gim55CknEz26rbm-kirl2Ycx4AsG6qNZkGSqewkqksLsJNEe1acw7ZrQ8_mK9wTXjCNw5BOa2DrmqbcjIrOF63nQ5Sx7SdCP2EO1HYCYkZkLW7z9W197ckEPBZDlHJ3mJ5K-1XhTuM9i6DT2YjCQTWKjHjZf8ZbVr54VVODgREOxQ39kCBIDs_O1vk"/><div class="flex items-baseline gap-space-sm truncate"><span class="font-headline-lg text-headline-lg font-medium text-on-surface tracking-tight whitespace-nowrap">HDFC Scheme Facts</span><span class="hidden lg:inline-flex items-center px-space-sm py-space-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/30">Direct Growth Schemes (5 Tracked)</span></div></div><div class="flex items-center gap-space-md shrink-0"><div class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-low border border-secondary-container/30 text-secondary"><span class="material-symbols-outlined text-[16px] text-secondary">shield</span><span class="font-label-sm text-label-sm tracking-wide text-on-surface-variant">Facts-only. No investment advice.</span><span class="w-1.5 h-1.5 rounded-full bg-secondary-container ml-space-xs"></span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-[260px] bg-surface-container-lowest flex flex-col z-40 shadow-[1px_0_10px_rgba(0,0,0,0.25)]"><div class="p-space-md pb-space-sm"><button class="w-full flex items-center justify-center gap-space-sm py-space-sm px-space-md rounded bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>New Inquiry</span></button></div><div class="flex-1 overflow-y-auto px-space-sm py-space-xs space-y-space-md"><nav class="space-y-space-xs" data-active-classes="bg-surface-container-high text-on-surface font-medium rounded-lg"><div class="px-space-sm pt-space-xs pb-space-xs font-label-sm text-label-sm text-on-surface-variant/70 uppercase tracking-wider">Recent Questions</div><div class="group relative flex items-center justify-between rounded-lg px-space-sm py-space-xs text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors"><a aria-current="page" class="flex-1 min-w-0 pr-space-xs bg-surface-container-high text-on-surface font-medium rounded-lg" data-path="active-chat" href="#"><span class="font-body-sm text-body-sm truncate block">HDFC Top 100 TER breakdown</span></a><div class="opacity-0 group-hover:opacity-100 flex items-center gap-space-xs text-outline hover:text-on-surface transition-opacity"><button class="hover:text-on-surface" title="Rename" type="button"><span class="material-symbols-outlined text-[16px]">edit</span></button><button class="hover:text-error" title="Delete" type="button"><span class="material-symbols-outlined text-[16px]">delete</span></button></div></div><div class="group relative flex items-center justify-between rounded-lg px-space-sm py-space-xs text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors"><a class="flex-1 min-w-0 pr-space-xs" data-path="scheme-comparator" href="#"><span class="font-body-sm text-body-sm truncate block">Mid-Cap vs Small-Cap AUM</span></a><div class="opacity-0 group-hover:opacity-100 flex items-center gap-space-xs text-outline hover:text-on-surface transition-opacity"><button class="hover:text-on-surface" title="Rename" type="button"><span class="material-symbols-outlined text-[16px]">edit</span></button><button class="hover:text-error" title="Delete" type="button"><span class="material-symbols-outlined text-[16px]">delete</span></button></div></div></nav><nav class="space-y-space-xs" data-active-classes="bg-surface-container-high text-on-surface font-medium rounded-lg"><div class="px-space-sm pt-space-sm pb-space-xs font-label-sm text-label-sm text-on-surface-variant/70 uppercase tracking-wider">Previous Days</div><div class="group relative flex items-center justify-between rounded-lg px-space-sm py-space-xs text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors"><a class="flex-1 min-w-0 pr-space-xs" data-path="regulatory-filings" href="#"><span class="font-body-sm text-body-sm truncate block">Flexi Cap benchmark disclosure</span></a><div class="opacity-0 group-hover:opacity-100 flex items-center gap-space-xs text-outline hover:text-on-surface transition-opacity"><button class="hover:text-on-surface" title="Rename" type="button"><span class="material-symbols-outlined text-[16px]">edit</span></button><button class="hover:text-error" title="Delete" type="button"><span class="material-symbols-outlined text-[16px]">delete</span></button></div></div><div class="group relative flex items-center justify-between rounded-lg px-space-sm py-space-xs text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors"><a class="flex-1 min-w-0 pr-space-xs" data-path="audited-metrics" href="#"><span class="font-body-sm text-body-sm truncate block">Balanced Advantage exit load</span></a><div class="opacity-0 group-hover:opacity-100 flex items-center gap-space-xs text-outline hover:text-on-surface transition-opacity"><button class="hover:text-on-surface" title="Rename" type="button"><span class="material-symbols-outlined text-[16px]">edit</span></button><button class="hover:text-error" title="Delete" type="button"><span class="material-symbols-outlined text-[16px]">delete</span></button></div></div></nav></div><div class="p-space-md bg-surface-container-low/70 space-y-space-xs text-on-surface-variant/80"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px] text-primary">verified</span><span class="font-label-sm text-label-sm font-semibold text-on-surface">Groww Disclosures Verified</span></div><p class="font-citation text-citation text-on-surface-variant leading-snug">Daily audited sync: 5 Direct Growth equity &amp; hybrid schemes. Source: Official SID/KIM filings.</p></div></aside><div class="pl-[260px]"><main class="w-full min-h-[calc(100vh-4rem)] pt-16 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-surface-container-low via-surface to-background text-on-surface flex flex-col"><div class="flex flex-col w-full relative">
+<!-- Toast Notification / Verification Feed Alert -->
+<div class="fixed top-20 right-8 z-30 max-w-md w-full animate-fade-in transition-all duration-300" id="statutory-toast">
+<div class="bg-surface-container-high/95 backdrop-blur-md px-space-md py-space-sm rounded-xl shadow-xl flex items-center justify-between gap-space-md border border-surface-bright">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="relative flex h-2 w-2 shrink-0">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface font-semibold tracking-wide flex items-center gap-1.5">
+<span>Statutory NAV &amp; TER Verified</span>
+<span class="text-on-surface-variant font-normal">• 06:00 IST today</span>
+</p>
+<p class="font-citation text-citation text-on-surface-variant truncate">Direct feeds confirmed against AMFI &amp; Groww audited datasets.</p>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface shrink-0 p-1 rounded hover:bg-surface-container transition-colors" onclick="document.getElementById('statutory-toast').classList.add('opacity-0', 'pointer-events-none')" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</div>
+<!-- Workspace Sub-Header with Scheme Selector Ticker -->
+<div class="w-full bg-surface-container-lowest px-gutter py-space-sm shadow-sm">
+<div class="max-w-[840px] mx-auto flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Current Focus</span>
+<div class="flex items-center gap-space-xs px-space-sm py-0.5 rounded bg-surface-container-high text-on-surface font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>HDFC Top 100 Fund (Direct - Growth)</span>
+</div>
+<span class="hidden md:inline font-citation text-citation text-on-surface-variant/80">ISIN: INF179K01BE2</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-1 text-on-surface-variant hover:text-primary font-citation text-citation transition-colors px-space-xs py-1" type="button">
+<span class="material-symbols-outlined text-[14px]">history</span>
+<span>Session Log</span>
+</button>
+<span class="text-surface-container-highest">|</span>
+<button class="flex items-center gap-1 text-on-surface-variant hover:text-primary font-citation text-citation transition-colors px-space-xs py-1" type="button">
+<span class="material-symbols-outlined text-[14px]">download</span>
+<span>Export KIM</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Central Structured Conversation Column -->
+<div class="w-full max-w-[840px] mx-auto px-gutter py-space-xl flex flex-col gap-space-xl pb-40">
+<!-- SYSTEM ANCHOR / COMPLIANCE SCOPE BANNER -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex items-start gap-space-md shadow-sm">
+<div class="p-space-xs rounded bg-surface-container-high text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">account_balance</span>
+</div>
+<div class="flex-1 space-y-1">
+<div class="flex items-center justify-between">
+<h2 class="font-label-lg text-label-lg text-on-surface font-semibold tracking-tight">Institutional Facts Inquiry Engine</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant/70 uppercase">SEBI Regulated Scope</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Retrieves non-speculative factual parameters strictly from Scheme Information Documents (SID), Key Information Memorandums (KIM), and official depository filings. No predictive models or advisory recommendations are provided.
+        </p>
+</div>
+</div>
+<!-- MESSAGE TURN 1: User Query -->
+<div class="flex flex-col items-end gap-space-xs pl-12">
+<div class="bg-surface-container-highest/90 text-on-surface px-space-md py-space-sm rounded-xl rounded-tr-none shadow-md max-w-[85%]">
+<p class="font-body-md text-body-md text-on-surface">What is the expense ratio of HDFC Large Cap Fund Direct Growth?</p>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant pr-1">
+<span class="font-citation text-citation">10:14 AM</span>
+<span class="material-symbols-outlined text-[14px] text-primary">done_all</span>
+</div>
+</div>
+<!-- MESSAGE TURN 2: Assistant Factual Answer -->
+<div class="flex flex-col gap-space-xs pr-8">
+<div class="bg-surface-container rounded-xl shadow-lg p-space-lg space-y-space-md">
+<!-- Header Ribbon -->
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-high/40 px-space-md py-space-xs -mx-space-lg -mt-space-lg rounded-t-xl">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="font-label-md text-label-md font-semibold text-primary">Statutory Metric Disclosure</span>
+<span class="text-surface-container-highest">•</span>
+<span class="font-citation text-citation text-on-surface-variant">HDFC Top 100 (Direct - Growth)</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-0.5 rounded text-primary">
+<span class="material-symbols-outlined text-[12px]">security</span>
+<span class="font-label-sm text-label-sm">Audited KIM</span>
+</div>
+</div>
+<!-- Body Fact Statement (Strictly <= 3 sentences) -->
+<div class="space-y-space-sm">
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed font-normal">
+            The expense ratio of HDFC Top 100 Fund (Direct Plan - Growth) is 1.09% inclusive of GST, compared to the category average of 1.02%. It carries no entry load, and an exit load of 1.00% if redeemed within 1 year.
+          </p>
+</div>
+<!-- Metric Highlighting Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="bg-surface-container-low p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase tracking-wider">Total Expense Ratio</span>
+<div class="flex items-baseline gap-space-xs mt-0.5">
+<span class="font-headline-md text-headline-md font-medium text-primary">1.09%</span>
+<span class="font-citation text-citation text-on-surface-variant">incl. GST</span>
+</div>
+<span class="font-citation text-citation text-on-surface-variant/80 block mt-1">Direct Plan baseline</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase tracking-wider">Category Average TER</span>
+<div class="flex items-baseline gap-space-xs mt-0.5">
+<span class="font-headline-md text-headline-md font-medium text-on-surface">1.02%</span>
+<span class="font-citation text-citation text-on-surface-variant">Large Cap</span>
+</div>
+<span class="font-citation text-citation text-secondary block mt-1">+0.07% vs category peer median</span>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase tracking-wider">Exit Load Policy</span>
+<div class="flex items-baseline gap-space-xs mt-0.5">
+<span class="font-headline-md text-headline-md font-medium text-on-surface">1.00%</span>
+<span class="font-citation text-citation text-on-surface-variant">≤ 365 Days</span>
+</div>
+<span class="font-citation text-citation text-on-surface-variant/80 block mt-1">Nil thereafter</span>
+</div>
+</div>
+<!-- Citation & Audit Line -->
+<div class="pt-space-sm flex flex-wrap items-center justify-between gap-space-sm text-on-surface-variant bg-surface-container-low/50 p-space-sm rounded-lg">
+<div class="flex items-center gap-space-sm flex-wrap">
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary hover:text-primary-fixed transition-colors" href="https://groww.in/mutual-funds/hdfc-top-100-fund-direct-growth" rel="noopener noreferrer" target="_blank">
+<span>Source: Groww Scheme Factsheet (HDFC Top 100 Direct-Growth)</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+<span class="text-surface-container-highest hidden sm:inline">•</span>
+<span class="font-citation text-citation text-on-surface-variant">Updated: Last updated from sources: 2025-02-15</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[14px]">format_image_left</span>
+<span class="font-label-sm text-label-sm tracking-wide">Verified Statutory Disclosure</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant pl-2">
+<span class="font-citation text-citation">10:14 AM</span>
+<span class="text-surface-container-highest">•</span>
+<span class="font-citation text-citation">Depository hash verified #09AF2</span>
+</div>
+</div>
+<!-- MESSAGE TURN 3: User Advice-Seeking Query -->
+<div class="flex flex-col items-end gap-space-xs pl-12">
+<div class="bg-surface-container-highest/90 text-on-surface px-space-md py-space-sm rounded-xl rounded-tr-none shadow-md max-w-[85%]">
+<p class="font-body-md text-body-md text-on-surface">Should I invest in HDFC Mid Cap or HDFC Top 100 for better returns next year?</p>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant pr-1">
+<span class="font-citation text-citation">10:15 AM</span>
+<span class="material-symbols-outlined text-[14px] text-primary">done_all</span>
+</div>
+</div>
+<!-- MESSAGE TURN 4: Refusal Bubble (Compliance Guard) -->
+<div class="flex flex-col gap-space-xs pr-8">
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-md space-y-space-sm relative overflow-hidden">
+<!-- Colored Warning Indicator Rail -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary-container"></div>
+<div class="flex items-center justify-between pl-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary-container text-[18px]">policy</span>
+<span class="font-label-md text-label-md font-semibold tracking-wider text-secondary uppercase">COMPLIANCE DIRECTIVE: FACT-ONLY SCOPE</span>
+</div>
+<span class="font-citation text-citation px-space-xs py-0.5 rounded bg-surface-container-highest text-secondary-fixed-dim">SEBI/HO/IMD/DF2/CIR/P/2019</span>
+</div>
+<div class="pl-space-xs">
+<p class="font-body-md text-body-md text-secondary leading-relaxed">
+            This assistant provides objective scheme specifications only. It does not provide investment advice, return projections, risk suitability analysis, or comparative purchase recommendations. Please review scheme documents or consult a SEBI-registered investment advisor.
+          </p>
+</div>
+<div class="pl-space-xs pt-space-xs flex flex-wrap gap-space-sm">
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-sm text-label-sm transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span>Compare Statutory Objectives</span>
+</button>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-sm text-label-sm transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[14px]">speed</span>
+<span>View Risk-o-Meter Profiles</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant pl-2">
+<span class="font-citation text-citation">10:15 AM</span>
+<span class="text-surface-container-highest">•</span>
+<span class="font-citation text-citation text-secondary">Fiduciary guard engaged</span>
+</div>
+</div>
+<!-- MESSAGE TURN 5: User Requests Performance / Ranking -->
+<div class="flex flex-col items-end gap-space-xs pl-12">
+<div class="bg-surface-container-highest/90 text-on-surface px-space-md py-space-sm rounded-xl rounded-tr-none shadow-md max-w-[85%]">
+<p class="font-body-md text-body-md text-on-surface">Show me the 5-year annualized return chart and CAGR ranking.</p>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant pr-1">
+<span class="font-citation text-citation">10:16 AM</span>
+<span class="material-symbols-outlined text-[14px] text-primary">done_all</span>
+</div>
+</div>
+<!-- MESSAGE TURN 6: Performance Redirect Bubble (Link-only, No Charts) -->
+<div class="flex flex-col gap-space-xs pr-8">
+<div class="bg-surface-container rounded-xl shadow-md p-space-md space-y-space-md">
+<div class="flex items-center gap-space-xs pb-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px]">launch</span>
+<span class="font-label-md text-label-md font-semibold tracking-wider text-tertiary uppercase">PERFORMANCE REDIRECT</span>
+<span class="text-surface-container-highest">•</span>
+<span class="font-citation text-citation text-on-surface-variant">External Audited Portal Only</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+          Historical return metrics and benchmark comparison charts are hosted exclusively on external audited disclosure portals.
+        </p>
+<!-- Redirect CTA Box -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="space-y-0.5">
+<span class="font-label-sm text-label-sm text-on-surface font-medium block">Audited NAV Track Record &amp; Trailing CAGR</span>
+<span class="font-citation text-citation text-on-surface-variant">Verified against Nifty 100 TRI benchmark data on Groww</span>
+</div>
+<a class="shrink-0 px-space-md py-space-sm rounded bg-surface-container-highest hover:bg-surface-bright text-tertiary hover:text-tertiary-fixed font-label-md text-label-md transition-colors flex items-center justify-center gap-space-xs shadow-sm" href="https://groww.in/mutual-funds/hdfc-top-100-fund-direct-growth" rel="noopener noreferrer" target="_blank">
+<span>View Audited Returns on Groww Scheme Page</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant pl-2">
+<span class="font-citation text-citation">10:16 AM</span>
+<span class="text-surface-container-highest">•</span>
+<span class="font-citation text-citation">SEBI Circular SEBI/HO/IMD/IMD-I/P/CIR/2021/586</span>
+</div>
+</div>
+<!-- MESSAGE TURN 7: Loading State (Ongoing prompt lookup) -->
+<div class="flex flex-col gap-space-xs pr-8 animate-pulse">
+<div class="bg-surface-container-low/80 backdrop-blur-sm rounded-xl p-space-md flex items-center gap-space-md shadow-sm">
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-highest">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-bounce"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-bounce [animation-delay:0.2s]"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-bounce [animation-delay:0.4s]"></span>
+</div>
+<div class="min-w-0 flex-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Looking up official facts from scheme information document…</span>
+</div>
+<span class="font-citation text-citation text-outline uppercase tracking-wider shrink-0">Reading KIM Annexure</span>
+</div>
+</div>
+</div>
+<!-- FIXED BOTTOM COMPOSER DOCK -->
+<div class="fixed bottom-0 left-[260px] right-0 z-30 bg-surface-container-lowest/95 backdrop-blur-xl px-gutter py-space-md shadow-[0_-4px_20px_rgba(0,0,0,0.4)]">
+<div class="max-w-[840px] mx-auto space-y-space-sm">
+<!-- Quick Context Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 no-scrollbar text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline shrink-0 pr-1">Suggested Inquiries:</span>
+<button class="shrink-0 px-space-sm py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors flex items-center gap-1" onclick="setQuery('What is the exit load for HDFC Mid Cap Fund?')" type="button">
+<span>Exit load: HDFC Mid Cap</span>
+</button>
+<button class="shrink-0 px-space-sm py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors flex items-center gap-1" onclick="setQuery('What is the benchmark of HDFC Flexi Cap Fund?')" type="button">
+<span>Benchmark: HDFC Flexi Cap</span>
+</button>
+<button class="shrink-0 px-space-sm py-1 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors flex items-center gap-1" onclick="setQuery('Who is the fund manager for HDFC Balanced Advantage Fund?')" type="button">
+<span>Fund Manager: Balanced Advantage</span>
+</button>
+</div>
+<!-- Main Input Box with Active Focus Ring & Send Trigger -->
+<div class="relative flex items-center bg-surface-container rounded-xl shadow-inner focus-within:ring-2 focus-within:ring-primary/60 transition-all">
+<div class="pl-space-md text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full bg-transparent py-3.5 px-space-md text-on-surface font-body-md text-body-md placeholder-outline focus:outline-none" id="chat-input" placeholder="Ask a statutory fact about HDFC Direct Growth schemes (TER, Exit Load, Benchmark)..." type="text" value="What is the exit load for HDFC Mid Cap Fund?"/>
+<div class="pr-space-sm flex items-center gap-space-xs">
+<button class="text-on-surface-variant hover:text-on-surface p-1.5 rounded hover:bg-surface-container-high transition-colors" onclick="document.getElementById('chat-input').value=''" title="Clear input" type="button">
+<span class="material-symbols-outlined text-[18px]">backspace</span>
+</button>
+<button class="px-space-md py-2 rounded bg-primary text-on-primary hover:bg-primary-fixed transition-colors font-label-lg text-label-lg flex items-center gap-1.5 shadow-md font-semibold" id="send-button" type="button">
+<span>Inquire</span>
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+</button>
+</div>
+</div>
+<!-- Statutory Sub-Footer -->
+<div class="flex items-center justify-between text-on-surface-variant/70 px-1">
+<p class="font-citation text-citation flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+<span>Factual depository feed. Strictly no forward-looking guidance or financial recommendation.</span>
+</p>
+<span class="font-citation text-citation">Press <kbd class="px-1 py-0.5 rounded bg-surface-container text-on-surface font-mono text-[10px]">Enter</kbd> to submit</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function setQuery(query) {
+    const input = document.getElementById('chat-input');
+    if (input) {
+      input.value = query;
+      input.focus();
+    }
+  }
+
+  // Micro-interaction: Allow Enter key to trigger send response mockup
+  document.getElementById('chat-input')?.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+      const btn = document.getElementById('send-button');
+      if (btn) {
+        btn.classList.add('scale-95');
+        setTimeout(() => btn.classList.remove('scale-95'), 150);
+      }
+    }
+  });
+</script></main></div></body></html>

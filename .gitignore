@@ -1,0 +1,48 @@
+# Secrets / local env
+.env
+.env.local
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend (P3+)
+node_modules/
+apps/web/dist/
+apps/web/.vite/
+
+# Ingested corpus (regenerable locally / in CI)
+# Tracked: data/chunks.jsonl, data/corpus_manifest.json, data/sources.yaml
+# CI uploads data/chroma/ as the chroma-index Actions artifact (P7)
+data/raw/
+!data/raw/.gitkeep
+data/chroma/
+**/chroma/
+data/chunks/
+data/embeddings_dump.json
+*.chroma
+*.sqlite3
+
+# Local thread DB (P2)
+data/threads.db
+data/*.db
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

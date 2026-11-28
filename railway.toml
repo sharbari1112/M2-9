@@ -1,0 +1,16 @@
+# Railway service hints (Dockerfile is auto-detected at repo root).
+# Also set in the dashboard if config-as-code is unavailable for new projects:
+#   Healthcheck Path = /api/v1/health
+#   Healthcheck Timeout ≥ 120s
+#   Volume mount = /data
+#   RAM ≥ 2 GB
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+healthcheckPath = "/api/v1/health"
+healthcheckTimeout = 300
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5
