@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:40:32+00:00",
+  "generated_at": "2026-12-16T15:35:31+00:00",
   "source_count": 5,
   "chunk_count": 35,
   "sources": [
@@ -8,8 +8,8 @@
       "scheme_name": "HDFC Mid Cap Fund - Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "last_updated": "2026-12-15",
-      "fetched_at": "2026-12-16T00:40:32+00:00",
-      "content_hash": "sha256:56a03e04cd875737068ab1dfd74fa8467b988fc12f439363497e655be21375f9",
+      "fetched_at": "2026-12-16T15:35:31+00:00",
+      "content_hash": "sha256:d0fa946fa63a8c1f9d4e61b97ec36eacc8c57aea50b491bfef669a722b43b3de",
       "chunk_count": 7,
       "fact_types": [
         "benchmark",
@@ -26,8 +26,8 @@
       "scheme_name": "HDFC Small Cap Fund - Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
       "last_updated": "2026-12-15",
-      "fetched_at": "2026-12-16T00:40:32+00:00",
-      "content_hash": "sha256:c1fa326a3b575a636632fcfb9ca44006cf4d9eaaf83c93d586115b4938046c39",
+      "fetched_at": "2026-12-16T15:35:31+00:00",
+      "content_hash": "sha256:56bbbd348c21aff71fae75ba41003a2f1a423e1c103f9b91fcd9d196b6584469",
       "chunk_count": 7,
       "fact_types": [
         "benchmark",
@@ -44,8 +44,8 @@
       "scheme_name": "HDFC Large Cap Fund - Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "last_updated": "2026-12-15",
-      "fetched_at": "2026-12-16T00:40:32+00:00",
-      "content_hash": "sha256:bcd3d5e4d699d6b5b85695f35491783d4722052640896d7cf714604d78db2f88",
+      "fetched_at": "2026-12-16T15:35:31+00:00",
+      "content_hash": "sha256:870a83e7aa6f2639029fad3614152763a311f7a26ea5bd6a5908d0893918b882",
       "chunk_count": 7,
       "fact_types": [
         "benchmark",
@@ -62,8 +62,8 @@
       "scheme_name": "HDFC Silver ETF FoF - Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
       "last_updated": "2026-12-15",
-      "fetched_at": "2026-12-16T00:40:32+00:00",
-      "content_hash": "sha256:71ae76b93fd2a0e8e2d338ba293615ed44c10a7cb88a0e7f148be68e7380e566",
+      "fetched_at": "2026-12-16T15:35:31+00:00",
+      "content_hash": "sha256:c602a7c4a88098282c9d8c1c0d2b61775648bef096ce0a3b0c829bb59254b28a",
       "chunk_count": 7,
       "fact_types": [
         "benchmark",
@@ -80,8 +80,8 @@
       "scheme_name": "HDFC Multi Cap Fund - Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
       "last_updated": "2026-12-15",
-      "fetched_at": "2026-12-16T00:40:32+00:00",
-      "content_hash": "sha256:7ef2af737ca0d4dbe11f563f36148073e9050e7cb13c4ba84aa97fd091444788",
+      "fetched_at": "2026-12-16T15:35:31+00:00",
+      "content_hash": "sha256:ea3342dbe60b73ac5dd01cf484bed957f236b2a1e86662e89263170f9f4d094e",
       "chunk_count": 7,
       "fact_types": [
         "benchmark",
